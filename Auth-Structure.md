@@ -6,7 +6,7 @@ On the register page, only the school administrator can register an account. Whe
 ##### Avoiding school repetition
 When a person makes an account as an administrator, take the user to a page which contains a form that the user can fill in all the information about the school. 
 
-After submitting the form, someone with admin access has to review the information. If all the information are correct and there isn't any duplication in the school, that administrator will be granted an access into @ School.
+After submitting the form, someone with admin access has to review the information. If all the information are correct and there isn't any duplication in the school, that user will be granted access to @ school as an administrator.
 
 #### How to create other types of account?
 ##### School Administrator
