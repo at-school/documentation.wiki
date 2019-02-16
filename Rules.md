@@ -1,0 +1,2 @@
+- Use two spaces for all JS file, four spaces for all Python file.
+- Never push directly into master unless the code has been reviewed by everyone.
