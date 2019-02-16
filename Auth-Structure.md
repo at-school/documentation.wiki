@@ -1,4 +1,4 @@
-## Auth Steps
+## Auth Flow
 ### Register
 #### Register Page
 On the register page, only the school administrator can register an account. When registering, always check if someone has already register for the school. If it does exist, prevent the user from making a new account.
