@@ -4,7 +4,9 @@
 On the register page, only the school administrator can register an account. When registering, always check if someone has already register for the school. If it does exist, prevent the user from making a new account.
 
 ##### Avoiding school repetition
-Feed the school name into Google Place APIs to get the id. Once we have the id, check if that id does exist in the database. If it does, throw an error, or else, take the user to the a form so that he/she can fill in the school information.
+When a person makes an account as an administrator, take the user to a page which contains a form that the user can fill in all the information about the school. 
+
+After submitting the form, someone with admin access has to review the information. If all the information are correct and there isn't any duplication in the school, that administrator will be granted an access into @ School.
 
 #### How to create other types of account?
 ##### School Administrator
