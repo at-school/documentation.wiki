@@ -3,9 +3,12 @@
 #### Register Page
 On the register page, only the school administrator can register an account. When registering, always check if someone has already register for the school. If it does exist, prevent the user from making a new account.
 
+##### Avoiding school repetition
+Feed the school name into Google Place APIs to get the id. Once we have the id, check if that id does exist in the database. If it does, throw an error, or else, take the user to the a form so that he/she can fill in the school information.
+
 #### How to create other types of account?
 ##### School Administrator
-School Administrator can invite other people to make accounts by typing their emails into a provided textbox, or uploading a txt file containing their emails. The system will then send out links to create account to every single email that is provided. With that link, people can activate accounts and fill in personal information.
+School Administrator can invite other people to make accounts by typing their emails into a provided text box, or uploading a txt file containing their emails. The system will then send out links to create account to every single email that is provided. With that link, people can activate accounts and fill in personal information.
 ##### Teacher
 Teachers can send out creating account emails to their students.
 ##### Student
